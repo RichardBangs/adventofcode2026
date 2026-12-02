@@ -8,7 +8,15 @@ public static class FileInput
         var path = Path.Combine(AppContext.BaseDirectory, "Inputs", filename);
         var lines = File.ReadAllLines(path);
 
-        return lines;        
+        return lines;
+    }
+
+    public static string ReadAllText(string filename)
+    {
+        var path = Path.Combine(AppContext.BaseDirectory, "Inputs", filename);
+        var txt = File.ReadAllText(path);
+
+        return txt;
     }
 
     public static List<int> ReadAllLinesAsInts(string filename)

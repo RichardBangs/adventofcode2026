@@ -8,7 +8,7 @@ public class Day1 : DayBase
 
     public Dictionary<int, int> GetDict()
     {
-        List<int> inputs = FileInput.ReadAllLinesAsInts("day1puzzle1.txt");
+        List<int> inputs = FileInput.ReadAllLinesAsInts("d1p1.txt");
 
         Dictionary<int, int> myDict = new();
 
